@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رحلتي في رمضان 🌙</title>
+    
+    <!-- ربط الخط -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- ربط CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h1>🌙 رحلتي في رمضان</h1>
+    <p class="subtitle">تابعي عبادتك يومياً واحتسبي الأجر 🤍</p>
+
+    <div class="buttons">
+        <button onclick="showSection('khatma')">ختمة القرآن 📖</button>
+        <button onclick="showSection('today')">اذكار اليوم</button>
+        <button onclick="showSection('morning')">اذكار الصباح</button>
+        <button onclick="showSection('evening')">اذكار المساء</button>
+        <button onclick="showSection('sleep')">اذكار النوم</button>
+        <button onclick="showSection('prayer')">اذكار الصلاة</button>
+        <button onclick="showSection('prophet')">الصلاة على النبي ﷺ</button>
+    </div>
+
+    <div id="content" class="content-box">
+        اختاري قسم لعرض الأذكار 🤍
+    </div>
+
+</div>
+
+<!-- ربط JS -->
+<script src="script.js"></script>
+</body>
+</html>
